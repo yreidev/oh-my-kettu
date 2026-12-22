@@ -25,7 +25,9 @@ MAX_PACKAGE_BYTES = 25 * 1024 * 1024
 MAX_PACKAGE_FILES = 500
 MAX_MANIFEST_BYTES = 256 * 1024
 MAX_CSS_BYTES = 512 * 1024
+MAX_README_BYTES = 128 * 1024
 MAX_PREVIEW_DIM = 4096
+README_RE = re.compile(r"^README(?:\.[A-Za-z0-9-]+)?\.md$", re.I)
 
 ASSET_CAPS: dict[str, int] = {
     ".png": 5 * 1024 * 1024,
@@ -433,9 +435,22 @@ def check_theme(theme_dir: Path, readme_versions: dict[str, str]) -> tuple[dict 
 
     top_entries = sorted(p.name for p in theme_dir.iterdir())
     allowed_top = {"theme.json", "theme.css", "assets"}
-    extra_top = [name for name in top_entries if name not in allowed_top]
+    extra_top = [name for name in top_entries if name not in allowed_top and not README_RE.match(name)]
     if extra_top:
         errors.append(f"disallowed top-level entries: {extra_top}")
+    for name in top_entries:
+        if README_RE.match(name):
+            rp = theme_dir / name
+            if rp.is_file():
+                raw = rp.read_bytes()
+                if len(raw) > MAX_README_BYTES:
+                    errors.append(f"{name} exceeds 128 KiB ({len(raw)} bytes)")
+                if raw.startswith(b"\xef\xbb\xbf") or b"\x00" in raw:
+                    errors.append(f"{name} must be clean UTF-8 without BOM or null bytes")
+                try:
+                    raw.decode("utf-8")
+                except UnicodeDecodeError as exc:
+                    errors.append(f"{name} invalid UTF-8: {exc}")
 
     files: list[Path] = []
     seen_norm: dict[str, str] = {}

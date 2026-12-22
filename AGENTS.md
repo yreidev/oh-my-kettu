@@ -2,7 +2,7 @@
 
 ## Theme Package Layout
 
-- Keep each directory under `themes/<theme-id>/` limited to `theme.json`, optional `theme.css`, and `assets/` so it passes Kettu Format 2 package checks.
+- Keep each directory under `themes/<theme-id>/` limited to `theme.json`, optional `theme.css`, optional listing `README.md` / `README.<lang>.md` (≤ 128 KiB), and `assets/` so it passes Kettu Format 2 package checks.
 - Do not put repository notes or tooling files inside `themes/<theme-id>/`.
 - After editing a theme, validate `themes/<theme-id>` with Kettu's `marketplace_check` tool (and check contrast across option combinations when touching colors or backgrounds).
 

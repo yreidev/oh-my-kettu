@@ -4,11 +4,11 @@
   "author": "yreidev",
   "version": "0.1.0",
   "license": "MIT",
-  "description": "Minimalist hand-drawn ink theme with all 10 layers.",
+  "description": "Cozy hand-drawn ink theme with looping puppy doodles.",
   "locales": {
     "zh-CN": {
       "name": "线条小狗 · 极简线稿",
-      "description": "极简粗线条手绘风，十层能力全开。"
+      "description": "软萌粗线条手绘风，浅深双色伴随动态小狗。"
     }
   },
   "preview": "assets/preview.png",
