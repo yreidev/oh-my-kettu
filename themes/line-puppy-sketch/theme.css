@@ -12,12 +12,8 @@
   box-shadow: var(--message-user-shadow);
 }
 
-/* 输入框：利落圆润手绘框与贴纸偏移投影 */
-[data-kettu-region='composer'] {
-  background-color: var(--composer-bg);
-  border: var(--composer-border-width) solid var(--composer-border);
-  box-shadow: var(--composer-shadow);
-}
+/* 输入框样式（bg/border/radius/shadow）交由 theme.json 的 composer-* 令牌直接作用在圆角卡片上，
+   不在外层 [data-kettu-region='composer'] 叠边框或阴影，避免四周露出直角边框。 */
 
 /* 侧边栏选中项：扁平纯色白贴纸/粉笔框 */
 html[data-theme='light'] [data-kettu-slot='sidebar-item'][aria-current='page'] {
@@ -107,16 +103,15 @@ html[data-theme='dark'] [data-kettu-slot='sidebar-item'][aria-current='page'] {
   text-underline-offset: 3px;
 }
 
+/* 弹出菜单与弹窗：简洁利落漫画描边（toast 是堆叠容器，阴影交由 elevation-toast 令牌） */
 html[data-theme='light'] [data-kettu-slot='popover'],
-html[data-theme='light'] [data-kettu-slot='dialog'],
-html[data-theme='light'] [data-kettu-slot='toast'] {
+html[data-theme='light'] [data-kettu-slot='dialog'] {
   border: 1.5px solid #22201d;
   box-shadow: 3px 3px 0 #22201d;
 }
 
 html[data-theme='dark'] [data-kettu-slot='popover'],
-html[data-theme='dark'] [data-kettu-slot='dialog'],
-html[data-theme='dark'] [data-kettu-slot='toast'] {
+html[data-theme='dark'] [data-kettu-slot='dialog'] {
   border: 1.5px solid rgb(235 229 216 / 45%);
   box-shadow: 3px 3px 0 #0a0a09;
 }
