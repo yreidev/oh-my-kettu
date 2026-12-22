@@ -5,6 +5,12 @@
   "version": "0.1.0",
   "license": "MIT",
   "description": "极简粗线条手绘风，十层能力全开。",
+  "locales": {
+    "en": {
+      "name": "Line Puppy Sketch",
+      "description": "Minimalist hand-drawn ink theme with all 10 layers."
+    }
+  },
   "preview": "assets/preview.png",
   "fonts": {
     "ui": "inter",
