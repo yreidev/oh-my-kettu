@@ -1,0 +1,118 @@
+/* 线条小狗 · 极简线稿 (Line Puppy Sketch) — Kettu Format 2 Theme CSS */
+/* 致敬原版极简粗线条平涂手绘风：利落描边、无多余渐变模糊、扁平贴纸感硬阴影。 */
+
+[data-kettu-region='sidebar'] {
+  border-right: var(--border-width) solid var(--border-subtle);
+}
+
+/* 用户消息气泡：原版便利贴/气泡描边与硬阴影 */
+[data-kettu-slot='message-user-bubble'] {
+  background-color: var(--message-user-bg);
+  border: var(--message-user-border-width) solid var(--message-user-border);
+  box-shadow: var(--message-user-shadow);
+}
+
+/* 输入框：利落圆润手绘框与贴纸偏移投影 */
+[data-kettu-region='composer'] {
+  background-color: var(--composer-bg);
+  border: var(--composer-border-width) solid var(--composer-border);
+  box-shadow: var(--composer-shadow);
+}
+
+/* 侧边栏选中项：扁平纯色白贴纸/粉笔框 */
+html[data-theme='light'] [data-kettu-slot='sidebar-item'][aria-current='page'] {
+  background-color: var(--sidebar-item-active-bg);
+  border: var(--border-width) solid #22201d;
+  box-shadow: 2px 2px 0 #22201d;
+}
+
+html[data-theme='dark'] [data-kettu-slot='sidebar-item'][aria-current='page'] {
+  background-color: var(--sidebar-item-active-bg);
+  border: var(--border-width) solid var(--border-strong);
+  box-shadow: 2px 2px 0 #0a0a09;
+}
+
+/* 发送按钮：Q 弹轻按反馈 */
+[data-kettu-slot='composer-send'] {
+  border: var(--border-width) solid var(--primary-ring);
+  box-shadow: var(--button-shadow);
+  transition: transform 110ms var(--ease-standard, ease), box-shadow 110ms var(--ease-standard, ease);
+}
+
+[data-kettu-slot='composer-send']:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+}
+
+[data-kettu-slot='composer-send']:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: none;
+}
+
+/* 代码块：整洁笔记本卡片与粗描边顶栏分割 */
+[data-kettu-slot='code-block'] {
+  border: var(--code-block-border-width) solid var(--code-block-border);
+}
+
+[data-kettu-slot='code-block-header'] {
+  border-bottom: var(--code-block-border-width) solid var(--code-block-border);
+}
+
+/* 子智能体卡片：统一贴纸描边 + 左色条 */
+[data-kettu-slot='subagent-result'] {
+  border: var(--border-width) solid var(--subagent-border);
+}
+
+[data-kettu-slot='subagent-result'][data-state='running'],
+[data-kettu-slot='subagent-result'][data-state='waiting'] {
+  border-left: 4px solid var(--status-dot-active);
+}
+
+[data-kettu-slot='subagent-result'][data-state='done'] {
+  border-left: 4px solid var(--subagent-done);
+}
+
+[data-kettu-slot='subagent-result'][data-state='failed'] {
+  border-left: 4px solid var(--subagent-failed);
+}
+
+[data-kettu-slot='subagent-result'][data-state='stopped'] {
+  border-left: 4px solid var(--subagent-stopped);
+}
+
+/* 标签页激活态：贴纸下划线指示 */
+[data-kettu-slot='tab'][aria-selected='true'],
+[data-kettu-slot='tab'][data-selected],
+[data-kettu-slot='tab'][data-active] {
+  box-shadow: inset 0 -2px 0 var(--tab-indicator);
+}
+
+/* 开关与浮层：简洁利落漫画描边 */
+[data-kettu-slot='switch'] {
+  border: var(--border-width) solid var(--border-strong);
+}
+
+html[data-theme='light'] [data-kettu-slot='popover'],
+html[data-theme='light'] [data-kettu-slot='dialog'],
+html[data-theme='light'] [data-kettu-slot='toast'] {
+  border: 1.5px solid #22201d;
+  box-shadow: 3px 3px 0 #22201d;
+}
+
+html[data-theme='dark'] [data-kettu-slot='popover'],
+html[data-theme='dark'] [data-kettu-slot='dialog'],
+html[data-theme='dark'] [data-kettu-slot='toast'] {
+  border: 1.5px solid rgb(235 229 216 / 45%);
+  box-shadow: 3px 3px 0 #0a0a09;
+}
+
+/* 减弱动态效果 */
+@media (prefers-reduced-motion: reduce) {
+  [data-kettu-slot='composer-send'] {
+    transition: none;
+  }
+
+  [data-kettu-slot='composer-send']:hover:not(:disabled),
+  [data-kettu-slot='composer-send']:active:not(:disabled) {
+    transform: none;
+  }
+}
