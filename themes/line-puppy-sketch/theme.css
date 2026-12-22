@@ -51,6 +51,7 @@ html[data-theme='dark'] [data-kettu-slot='sidebar-item'][aria-current='page'] {
 /* 代码块：整洁笔记本卡片与粗描边顶栏分割 */
 [data-kettu-slot='code-block'] {
   border: var(--code-block-border-width) solid var(--code-block-border);
+  box-shadow: var(--code-block-shadow);
 }
 
 [data-kettu-slot='code-block-header'] {
@@ -60,6 +61,7 @@ html[data-theme='dark'] [data-kettu-slot='sidebar-item'][aria-current='page'] {
 /* 子智能体卡片：统一贴纸描边 + 左色条 */
 [data-kettu-slot='subagent-result'] {
   border: var(--border-width) solid var(--subagent-border);
+  box-shadow: var(--subagent-shadow);
 }
 
 [data-kettu-slot='subagent-result'][data-state='running'],
@@ -89,6 +91,20 @@ html[data-theme='dark'] [data-kettu-slot='sidebar-item'][aria-current='page'] {
 /* 开关与浮层：简洁利落漫画描边 */
 [data-kettu-slot='switch'] {
   border: var(--border-width) solid var(--border-strong);
+}
+
+[data-kettu-slot='switch-thumb'] {
+  box-shadow: var(--switch-thumb-shadow);
+}
+
+/* 滚动条滑块：简洁圆润墨线 */
+[data-kettu-slot='scrollbar-thumb'] {
+  border-radius: 9999px;
+}
+
+/* 行内链接：手绘荧光下划线感 */
+[data-kettu-slot='link'] {
+  text-underline-offset: 3px;
 }
 
 html[data-theme='light'] [data-kettu-slot='popover'],

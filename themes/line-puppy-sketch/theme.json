@@ -2,15 +2,30 @@
   "kettuTheme": 2,
   "name": "线条小狗 · 极简线稿",
   "author": "Personal Theme",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "license": "MIT",
-  "description": "极简粗线条手绘风，昼夜双模式与循环动效。",
+  "description": "极简粗线条手绘风，十层能力全开。",
   "preview": "assets/preview.png",
   "fonts": {
     "ui": "inter",
     "prose": "inter",
-    "heading": "inter",
-    "code": "jetbrains-mono"
+    "heading": "SketchMarker",
+    "code": "jetbrains-mono",
+    "faces": [
+      {
+        "family": "SketchMarker",
+        "src": "assets/fonts/lxgw-marker-gothic.woff2",
+        "weight": "400",
+        "style": "normal"
+      }
+    ]
+  },
+  "sounds": {
+    "approval": "assets/sounds/approval.wav",
+    "turnEnded": "assets/sounds/turn-ended.wav",
+    "bot": "assets/sounds/bot.wav",
+    "subtask": "assets/sounds/subtask.wav",
+    "error": "assets/sounds/error.wav"
   },
   "window": {
     "material": "none",
@@ -86,20 +101,45 @@
       "src": "assets/icons/folders/folder-src.svg",
       "src-open": "assets/icons/folders/folder-src-open.svg",
       "assets": "assets/icons/folders/folder-assets.svg",
-      "assets-open": "assets/icons/folders/folder-assets-open.svg"
+      "assets-open": "assets/icons/folders/folder-assets-open.svg",
+      "components": "assets/icons/folders/folder-components.svg",
+      "components-open": "assets/icons/folders/folder-components-open.svg",
+      "docs": "assets/icons/folders/folder-docs.svg",
+      "docs-open": "assets/icons/folders/folder-docs-open.svg",
+      "tests": "assets/icons/folders/folder-tests.svg",
+      "tests-open": "assets/icons/folders/folder-tests-open.svg",
+      "scripts": "assets/icons/folders/folder-scripts.svg",
+      "scripts-open": "assets/icons/folders/folder-scripts-open.svg"
     },
     "files": {
       "default": "assets/icons/files/file-default.svg",
       "md": "assets/icons/files/file-md.svg",
       "json": "assets/icons/files/file-json.svg",
+      "yaml": "assets/icons/files/file-yaml.svg",
+      "yml": "assets/icons/files/file-yaml.svg",
+      "toml": "assets/icons/files/file-toml.svg",
+      "xml": "assets/icons/files/file-xml.svg",
+      "csv": "assets/icons/files/file-csv.svg",
+      "env": "assets/icons/files/file-env.svg",
+      "lock": "assets/icons/files/file-lock.svg",
       "ts": "assets/icons/files/file-ts.svg",
       "tsx": "assets/icons/files/file-ts.svg",
       "js": "assets/icons/files/file-js.svg",
       "jsx": "assets/icons/files/file-js.svg",
       "mjs": "assets/icons/files/file-js.svg",
+      "vue": "assets/icons/files/file-vue.svg",
       "css": "assets/icons/files/file-css.svg",
       "html": "assets/icons/files/file-html.svg",
       "py": "assets/icons/files/file-py.svg",
+      "go": "assets/icons/files/file-go.svg",
+      "rs": "assets/icons/files/file-rs.svg",
+      "sql": "assets/icons/files/file-sql.svg",
+      "sh": "assets/icons/files/file-sh.svg",
+      "bash": "assets/icons/files/file-sh.svg",
+      "zsh": "assets/icons/files/file-sh.svg",
+      "zip": "assets/icons/files/file-zip.svg",
+      "tar": "assets/icons/files/file-zip.svg",
+      "gz": "assets/icons/files/file-zip.svg",
       "png": "assets/icons/files/file-image.svg",
       "jpg": "assets/icons/files/file-image.svg",
       "jpeg": "assets/icons/files/file-image.svg",
@@ -521,14 +561,28 @@
           "tokens": {
             "message-user-shadow": "2px 2px 0 #22201d",
             "composer-shadow": "3px 3px 0 #22201d",
-            "button-shadow": "1.5px 1.5px 0 #22201d"
+            "button-shadow": "1.5px 1.5px 0 #22201d",
+            "code-block-shadow": "2px 2px 0 #22201d",
+            "subagent-shadow": "2px 2px 0 #22201d",
+            "elevation-card": "2px 2px 0 #22201d",
+            "elevation-control": "1.5px 1.5px 0 #22201d",
+            "elevation-popover": "3px 3px 0 #22201d",
+            "elevation-dialog": "4px 4px 0 #22201d",
+            "elevation-toast": "3px 3px 0 #22201d"
           }
         },
         "dark": {
           "tokens": {
             "message-user-shadow": "2px 2px 0 #0a0a09",
             "composer-shadow": "3px 3px 0 #0a0a09",
-            "button-shadow": "1.5px 1.5px 0 #0a0a09"
+            "button-shadow": "1.5px 1.5px 0 #0a0a09",
+            "code-block-shadow": "2px 2px 0 #0a0a09",
+            "subagent-shadow": "2px 2px 0 #0a0a09",
+            "elevation-card": "2px 2px 0 #0a0a09",
+            "elevation-control": "1.5px 1.5px 0 #0a0a09",
+            "elevation-popover": "3px 3px 0 #0a0a09",
+            "elevation-dialog": "4px 4px 0 #0a0a09",
+            "elevation-toast": "3px 3px 0 #0a0a09"
           }
         }
       },
@@ -537,14 +591,28 @@
           "tokens": {
             "message-user-shadow": "none",
             "composer-shadow": "none",
-            "button-shadow": "none"
+            "button-shadow": "none",
+            "code-block-shadow": "none",
+            "subagent-shadow": "none",
+            "elevation-card": "none",
+            "elevation-control": "none",
+            "elevation-popover": "none",
+            "elevation-dialog": "none",
+            "elevation-toast": "none"
           }
         },
         "dark": {
           "tokens": {
             "message-user-shadow": "none",
             "composer-shadow": "none",
-            "button-shadow": "none"
+            "button-shadow": "none",
+            "code-block-shadow": "none",
+            "subagent-shadow": "none",
+            "elevation-card": "none",
+            "elevation-control": "none",
+            "elevation-popover": "none",
+            "elevation-dialog": "none",
+            "elevation-toast": "none"
           }
         }
       }
@@ -567,6 +635,102 @@
           "line-height-prose-user": 1.7
         }
       }
+    },
+    {
+      "id": "paper-pattern",
+      "type": "choice",
+      "label": {
+        "en": "Thread paper",
+        "zh-CN": "对话画纸纹"
+      },
+      "description": {
+        "en": "Keep the conversation pane blank, or add subtle sketchbook dots or grid lines.",
+        "zh-CN": "在纯净白纸、手账点阵与方格笔记纸之间切换对话区底纹。"
+      },
+      "default": "blank",
+      "choices": [
+        {
+          "value": "blank",
+          "label": {
+            "en": "Blank",
+            "zh-CN": "纯净白纸"
+          },
+          "swatch": {
+            "light": "#fffef9",
+            "dark": "#1b1a18"
+          }
+        },
+        {
+          "value": "dots",
+          "label": {
+            "en": "Dot grid",
+            "zh-CN": "手账点阵"
+          },
+          "swatch": {
+            "light": "#ece8dc",
+            "dark": "#2c2a26"
+          },
+          "patch": {
+            "light": {
+              "backgrounds": {
+                "thread": {
+                  "src": "assets/backgrounds/paper-dots-light.svg",
+                  "fit": "tile",
+                  "position": "center",
+                  "opacity": 0.9,
+                  "blur": 0
+                }
+              }
+            },
+            "dark": {
+              "backgrounds": {
+                "thread": {
+                  "src": "assets/backgrounds/paper-dots-dark.svg",
+                  "fit": "tile",
+                  "position": "center",
+                  "opacity": 0.9,
+                  "blur": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "value": "grid",
+          "label": {
+            "en": "Notebook grid",
+            "zh-CN": "方格笔记"
+          },
+          "swatch": {
+            "light": "#e3ded1",
+            "dark": "#33302b"
+          },
+          "patch": {
+            "light": {
+              "backgrounds": {
+                "thread": {
+                  "src": "assets/backgrounds/paper-grid-light.svg",
+                  "fit": "tile",
+                  "position": "center",
+                  "opacity": 0.9,
+                  "blur": 0
+                }
+              }
+            },
+            "dark": {
+              "backgrounds": {
+                "thread": {
+                  "src": "assets/backgrounds/paper-grid-dark.svg",
+                  "fit": "tile",
+                  "position": "center",
+                  "opacity": 0.9,
+                  "blur": 0
+                }
+              }
+            }
+          }
+        }
+      ]
     }
   ],
   "light": {
@@ -580,6 +744,20 @@
         "blur": 0,
         "overlay": "#fdfbf7",
         "overlayOpacity": 0
+      },
+      "sidebar": {
+        "src": "assets/backgrounds/paper-dots-light.svg",
+        "fit": "tile",
+        "position": "center",
+        "opacity": 1,
+        "blur": 0
+      },
+      "composer": {
+        "src": "assets/backgrounds/composer-note-light.svg",
+        "fit": "tile",
+        "position": "center",
+        "opacity": 0.9,
+        "blur": 0
       }
     },
     "icons": {
@@ -595,13 +773,30 @@
         "terminal": "assets/icons/ui-light/terminal.svg",
         "sidebar": "assets/icons/ui-light/sidebar.svg",
         "plugin": "assets/icons/ui-light/plugin.svg",
-        "theme": "assets/icons/ui-light/theme.svg"
+        "theme": "assets/icons/ui-light/theme.svg",
+        "refresh": "assets/icons/ui-light/refresh.svg",
+        "download": "assets/icons/ui-light/download.svg",
+        "upload": "assets/icons/ui-light/upload.svg",
+        "folder": "assets/icons/ui-light/folder.svg",
+        "file": "assets/icons/ui-light/file.svg",
+        "git-branch": "assets/icons/ui-light/git-branch.svg",
+        "play": "assets/icons/ui-light/play.svg",
+        "stop": "assets/icons/ui-light/stop.svg"
       }
     },
     "tokens": {
       "message-user-shadow": "2px 2px 0 #22201d",
       "composer-shadow": "3px 3px 0 #22201d",
-      "button-shadow": "1.5px 1.5px 0 #22201d"
+      "button-shadow": "1.5px 1.5px 0 #22201d",
+      "code-block-shadow": "2px 2px 0 #22201d",
+      "subagent-shadow": "2px 2px 0 #22201d",
+      "switch-thumb-shadow": "1px 1px 0 #22201d",
+      "tab-active-shadow": "none",
+      "elevation-card": "2px 2px 0 #22201d",
+      "elevation-control": "1.5px 1.5px 0 #22201d",
+      "elevation-popover": "3px 3px 0 #22201d",
+      "elevation-dialog": "4px 4px 0 #22201d",
+      "elevation-toast": "3px 3px 0 #22201d"
     },
     "colors": {
       "bg-app": "#fffef9",
@@ -788,6 +983,20 @@
         "blur": 0,
         "overlay": "#1b1915",
         "overlayOpacity": 0
+      },
+      "sidebar": {
+        "src": "assets/backgrounds/paper-dots-dark.svg",
+        "fit": "tile",
+        "position": "center",
+        "opacity": 1,
+        "blur": 0
+      },
+      "composer": {
+        "src": "assets/backgrounds/composer-note-dark.svg",
+        "fit": "tile",
+        "position": "center",
+        "opacity": 0.9,
+        "blur": 0
       }
     },
     "icons": {
@@ -803,13 +1012,30 @@
         "terminal": "assets/icons/ui-dark/terminal.svg",
         "sidebar": "assets/icons/ui-dark/sidebar.svg",
         "plugin": "assets/icons/ui-dark/plugin.svg",
-        "theme": "assets/icons/ui-dark/theme.svg"
+        "theme": "assets/icons/ui-dark/theme.svg",
+        "refresh": "assets/icons/ui-dark/refresh.svg",
+        "download": "assets/icons/ui-dark/download.svg",
+        "upload": "assets/icons/ui-dark/upload.svg",
+        "folder": "assets/icons/ui-dark/folder.svg",
+        "file": "assets/icons/ui-dark/file.svg",
+        "git-branch": "assets/icons/ui-dark/git-branch.svg",
+        "play": "assets/icons/ui-dark/play.svg",
+        "stop": "assets/icons/ui-dark/stop.svg"
       }
     },
     "tokens": {
       "message-user-shadow": "2px 2px 0 #0a0a09",
       "composer-shadow": "3px 3px 0 #0a0a09",
-      "button-shadow": "1.5px 1.5px 0 #0a0a09"
+      "button-shadow": "1.5px 1.5px 0 #0a0a09",
+      "code-block-shadow": "2px 2px 0 #0a0a09",
+      "subagent-shadow": "2px 2px 0 #0a0a09",
+      "switch-thumb-shadow": "1px 1px 0 #0a0a09",
+      "tab-active-shadow": "none",
+      "elevation-card": "2px 2px 0 #0a0a09",
+      "elevation-control": "1.5px 1.5px 0 #0a0a09",
+      "elevation-popover": "3px 3px 0 #0a0a09",
+      "elevation-dialog": "4px 4px 0 #0a0a09",
+      "elevation-toast": "3px 3px 0 #0a0a09"
     },
     "colors": {
       "bg-app": "#1b1a18",
