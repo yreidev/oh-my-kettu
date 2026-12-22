@@ -8,7 +8,7 @@
 oh-my-kettu/
 ├── README.md
 └── themes/
-    └── line-puppy-sketch/     # 线条小狗 · 极简线稿 (Format 2, v1.1.1)
+    └── line-puppy-sketch/     # 线条小狗 · 极简线稿 (Format 2, v1.1.2)
         ├── theme.json
         ├── theme.css
         └── assets/
@@ -20,7 +20,7 @@ oh-my-kettu/
 
 | 主题目录 | 名称 | 版本 | 说明 |
 | --- | --- | --- | --- |
-| `themes/line-puppy-sketch` | 线条小狗 · 极简线稿 | `1.1.1` | 极简粗线条手绘风，浅色 / 深色双模式，含 2K 背景图、1080p 静音循环动态壁纸、自定义图标、TextMate 配色与 7 项声明式选项。 |
+| `themes/line-puppy-sketch` | 线条小狗 · 极简线稿 | `1.1.2` | 极简粗线条手绘风，浅色 / 深色双模式，含 2K 背景图、1080p 静音循环动态壁纸、自定义图标、TextMate 配色与 7 项声明式选项。 |
 
 > **素材版权提示**：`themes/line-puppy-sketch/assets/` 中的壁纸、动效与应用图标包含线条小狗（Moonlab Studio）角色形象素材，**仅限个人本地自用**。如果要推送到 GitHub，请将仓库设为 **Private（私有）**，也不要把含版权角色素材的主题公开提交到 Kettu 市场。
 
