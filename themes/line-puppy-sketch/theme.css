@@ -5,6 +5,17 @@
   border-right: var(--border-width) solid var(--border-subtle);
 }
 
+/* 会话页与新建会话页的卡片底改透明，让底层 window 背景的左右两只小狗完整显示（开关侧栏都无缝衔接）；
+   右侧副面板、设置、市场与文件等页面继续保留实色底，确保内容清晰可读。 */
+[data-kettu-region='main'] [data-kettu-region='sheet']:not([data-kettu-region='side-panel']):has([data-kettu-region='thread'], [data-kettu-region='new'])::after {
+  background: transparent;
+}
+
+/* 对话滚动区的顶部/底部渐隐遮罩改透明，避免滚动时在背景小狗上方盖出纯色横带。 */
+[data-kettu-region='thread'] {
+  --scroll-fade-bg: transparent;
+}
+
 /* 用户消息气泡：原版便利贴/气泡描边与硬阴影 */
 [data-kettu-slot='message-user-bubble'] {
   background-color: var(--message-user-bg);

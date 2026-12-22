@@ -8,7 +8,7 @@
 oh-my-kettu/
 ├── README.md
 └── themes/
-    └── line-puppy-sketch/     # 线条小狗 · 极简线稿 (Format 2, v1.2.1)
+    └── line-puppy-sketch/     # 线条小狗 · 极简线稿 (Format 2, v1.2.3)
         ├── theme.json
         ├── theme.css
         └── assets/
@@ -20,7 +20,7 @@ oh-my-kettu/
 
 | 主题目录 | 名称 | 版本 | 说明 |
 | --- | --- | --- | --- |
-| `themes/line-puppy-sketch` | 线条小狗 · 极简线稿 | `1.2.1` | 极简粗线条手绘风，补齐 Format 2 全部 10 层能力：浅/深双模式、8/8 声明式选项、2K 静图 + 1080p 循环视频、6 张无缝 SVG 纸纹背景、随包手写风标题字体、5 类原创提示音效、75 枚手绘 SVG 图标、TextMate 配色与自定义槽位 CSS。 |
+| `themes/line-puppy-sketch` | 线条小狗 · 极简线稿 | `1.2.3` | 极简粗线条手绘风，补齐 Format 2 全部 10 层能力：浅/深双模式、8/8 声明式选项、2K 静图 + 1080p 循环视频、6 张无缝 SVG 纸纹背景、随包手写风标题字体、5 类原创提示音效、75 枚手绘 SVG 图标、TextMate 配色与自定义槽位 CSS。 |
 
 > **素材与字体许可提示**：
 > - `themes/line-puppy-sketch/assets/backgrounds/sketch-*` 与 `app-icon.png` / `preview.png` 包含线条小狗（Moonlab Studio）角色形象素材，**仅限个人本地自用**；仓库请保持 **Private（私有）**，勿公开提交到 Kettu 市场。

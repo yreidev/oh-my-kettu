@@ -2,7 +2,7 @@
   "kettuTheme": 2,
   "name": "线条小狗 · 极简线稿",
   "author": "Personal Theme",
-  "version": "1.2.1",
+  "version": "1.2.3",
   "license": "MIT",
   "description": "极简粗线条手绘风，十层能力全开。",
   "preview": "assets/preview.png",
@@ -185,28 +185,28 @@
           "patch": {
             "light": {
               "colors": {
-                "info": "#b82d44",
-                "link": "#b82d44",
+                "info": "#a6263c",
+                "link": "#a6263c",
                 "link-hover": "#8f1f32",
                 "info-tint": "#fbedf0",
                 "info-tint-hover": "#f6dee3",
-                "focus": "rgb(184 45 68 / 55%)",
+                "focus": "rgb(166 38 60 / 55%)",
                 "selection": "rgb(224 74 95 / 20%)",
                 "edit-ring": "#c7344c",
                 "edit-selection": "#f7cfd6",
                 "heat-hue": "#c7344c",
-                "control-on": "#b82d44",
-                "switch-on": "#d94158",
-                "send": "#b82d44",
-                "primary-from": "#cf3851",
-                "primary-to": "#b82d44",
-                "primary-hover-from": "#db465e",
-                "primary-hover-to": "#c4344b",
+                "control-on": "#a6263c",
+                "switch-on": "#c9364d",
+                "send": "#a6263c",
+                "primary-from": "#bf2f47",
+                "primary-to": "#a6263c",
+                "primary-hover-from": "#cf3b53",
+                "primary-hover-to": "#b52b41",
                 "primary-ring": "#22201d",
                 "primary-foreground": "#ffffff",
-                "composer-send-bg": "#b82d44",
+                "composer-send-bg": "#a6263c",
                 "composer-send-fg": "#ffffff",
-                "tab-indicator": "#b82d44"
+                "tab-indicator": "#a6263c"
               }
             },
             "dark": {
@@ -223,7 +223,7 @@
                 "heat-hue": "#f28aa0",
                 "control-on": "#ff96aa",
                 "switch-on": "#e07087",
-                "send": "#bf3b53",
+                "send": "#d14d65",
                 "primary-from": "#ffa3b5",
                 "primary-to": "#ee8298",
                 "primary-hover-from": "#ffb8c6",
@@ -250,28 +250,28 @@
           "patch": {
             "light": {
               "colors": {
-                "info": "#8a5311",
-                "link": "#8a5311",
+                "info": "#7e4b0e",
+                "link": "#7e4b0e",
                 "link-hover": "#6b3f0b",
                 "info-tint": "#f8f1e4",
                 "info-tint-hover": "#f1e5cf",
-                "focus": "rgb(138 83 17 / 55%)",
+                "focus": "rgb(126 75 14 / 55%)",
                 "selection": "rgb(227 188 132 / 30%)",
                 "edit-ring": "#a6661a",
                 "edit-selection": "#f3ddb8",
                 "heat-hue": "#a6661a",
-                "control-on": "#8a5311",
-                "switch-on": "#b87421",
-                "send": "#8a5311",
-                "primary-from": "#9e6118",
-                "primary-to": "#855010",
-                "primary-hover-from": "#ad6c1e",
-                "primary-hover-to": "#945a15",
+                "control-on": "#7e4b0e",
+                "switch-on": "#a36317",
+                "send": "#7e4b0e",
+                "primary-from": "#8f5610",
+                "primary-to": "#7a490d",
+                "primary-hover-from": "#9e6118",
+                "primary-hover-to": "#875110",
                 "primary-ring": "#22201d",
                 "primary-foreground": "#fffef9",
-                "composer-send-bg": "#8a5311",
+                "composer-send-bg": "#7e4b0e",
                 "composer-send-fg": "#fffef9",
-                "tab-indicator": "#8a5311"
+                "tab-indicator": "#7e4b0e"
               }
             },
             "dark": {
@@ -288,7 +288,7 @@
                 "heat-hue": "#e3b562",
                 "control-on": "#f2c879",
                 "switch-on": "#cca04e",
-                "send": "#945d14",
+                "send": "#ae701c",
                 "primary-from": "#f5d089",
                 "primary-to": "#e0b360",
                 "primary-hover-from": "#fae0a8",
@@ -315,28 +315,28 @@
           "patch": {
             "light": {
               "colors": {
-                "info": "#1f6b3d",
-                "link": "#1f6b3d",
+                "info": "#1b6136",
+                "link": "#1b6136",
                 "link-hover": "#16502d",
                 "info-tint": "#e8f4ec",
                 "info-tint-hover": "#d8ecdf",
-                "focus": "rgb(31 107 61 / 55%)",
+                "focus": "rgb(27 97 54 / 55%)",
                 "selection": "rgb(107 181 126 / 24%)",
                 "edit-ring": "#29804b",
                 "edit-selection": "#c3e6ce",
                 "heat-hue": "#29804b",
-                "control-on": "#1f6b3d",
-                "switch-on": "#3b945c",
-                "send": "#1f6b3d",
-                "primary-from": "#287a48",
-                "primary-to": "#1f663a",
-                "primary-hover-from": "#318a54",
-                "primary-hover-to": "#267545",
+                "control-on": "#1b6136",
+                "switch-on": "#2f824e",
+                "send": "#1b6136",
+                "primary-from": "#237041",
+                "primary-to": "#1b5e34",
+                "primary-hover-from": "#2b7f4b",
+                "primary-hover-to": "#216b3d",
                 "primary-ring": "#22201d",
                 "primary-foreground": "#fffef9",
-                "composer-send-bg": "#1f6b3d",
+                "composer-send-bg": "#1b6136",
                 "composer-send-fg": "#fffef9",
-                "tab-indicator": "#1f6b3d"
+                "tab-indicator": "#1b6136"
               }
             },
             "dark": {
@@ -353,7 +353,7 @@
                 "heat-hue": "#7dc995",
                 "control-on": "#8cd9a5",
                 "switch-on": "#60b07b",
-                "send": "#287f4b",
+                "send": "#319157",
                 "primary-from": "#9ae0b0",
                 "primary-to": "#78c992",
                 "primary-hover-from": "#b2e8c3",
@@ -407,18 +407,12 @@
             "light": {
               "backgrounds": {
                 "window": {
-                  "src": "assets/backgrounds/sketch-light.png",
-                  "fit": "cover",
-                  "position": "bottom",
-                  "opacity": 1,
-                  "blur": 0,
-                  "overlay": "#f7f1e3",
-                  "overlayOpacity": 0.25
+                  "overlay": "#f7f1e3"
                 }
               },
               "colors": {
                 "bg-app": "#f7f1e3",
-                "bg-sidebar": "#efe7d4",
+                "bg-sidebar": "#f2ebdb",
                 "bg-surface": "#fcf8ee",
                 "bg-subtle": "#f0e8d6",
                 "bg-hover": "#ebe3d2",
@@ -471,26 +465,14 @@
             "light": {
               "backgrounds": {
                 "window": {
-                  "src": "assets/backgrounds/sketch-light.png",
-                  "fit": "cover",
-                  "position": "bottom",
-                  "opacity": 1,
-                  "blur": 0,
-                  "overlay": "#fefff9",
-                  "overlayOpacity": 0
+                  "src": "assets/backgrounds/sketch-light.png"
                 }
               }
             },
             "dark": {
               "backgrounds": {
                 "window": {
-                  "src": "assets/backgrounds/sketch-dark.png",
-                  "fit": "cover",
-                  "position": "bottom",
-                  "opacity": 1,
-                  "blur": 0,
-                  "overlay": "#1b1a16",
-                  "overlayOpacity": 0
+                  "src": "assets/backgrounds/sketch-dark.png"
                 }
               }
             }
@@ -506,8 +488,8 @@
         "zh-CN": "角落小狗淡化度"
       },
       "description": {
-        "en": "Lower the veil for bolder ink outlines, or raise it toward blank paper.",
-        "zh-CN": "默认 0 保持原版清晰粗黑线条；如想让角落小狗更淡或消除对比度提醒，向右拖动即可。"
+        "en": "Default 0 keeps crisp ink outlines; drag right to soften the corner doodles into the paper.",
+        "zh-CN": "默认 0 保持原版清晰粗黑线条；向右拖动可让角落小狗逐渐淡化融入纸底。"
       },
       "default": 0,
       "min": 0,
@@ -677,7 +659,7 @@
                   "src": "assets/backgrounds/paper-dots-light.svg",
                   "fit": "tile",
                   "position": "center",
-                  "opacity": 0.9,
+                  "opacity": 0.1,
                   "blur": 0
                 }
               }
@@ -688,7 +670,7 @@
                   "src": "assets/backgrounds/paper-dots-dark.svg",
                   "fit": "tile",
                   "position": "center",
-                  "opacity": 0.9,
+                  "opacity": 0.09,
                   "blur": 0
                 }
               }
@@ -712,7 +694,7 @@
                   "src": "assets/backgrounds/paper-grid-light.svg",
                   "fit": "tile",
                   "position": "center",
-                  "opacity": 0.9,
+                  "opacity": 0.065,
                   "blur": 0
                 }
               }
@@ -723,7 +705,7 @@
                   "src": "assets/backgrounds/paper-grid-dark.svg",
                   "fit": "tile",
                   "position": "center",
-                  "opacity": 0.9,
+                  "opacity": 0.065,
                   "blur": 0
                 }
               }
@@ -749,14 +731,14 @@
         "src": "assets/backgrounds/paper-dots-light.svg",
         "fit": "tile",
         "position": "center",
-        "opacity": 1,
+        "opacity": 0.08,
         "blur": 0
       },
       "composer": {
         "src": "assets/backgrounds/composer-note-light.svg",
         "fit": "tile",
         "position": "center",
-        "opacity": 0.9,
+        "opacity": 0.055,
         "blur": 0
       }
     },
@@ -815,10 +797,10 @@
       "text-primary": "#22201d",
       "text-secondary": "#423e38",
       "text-tertiary": "#524e46",
-      "text-placeholder": "#625d54",
+      "text-placeholder": "#59544c",
       "text-disabled": "#9e988c",
       "icon-default": "#22201d",
-      "link": "#b82d44",
+      "link": "#a6263c",
       "link-hover": "#8f1f32",
       "link-underline-color": "#e04a5f",
       "link-underline-hover-color": "#8f1f32",
@@ -843,13 +825,13 @@
       "scrollbar-thumb": "rgb(34 32 29 / 28%)",
       "scrollbar-thumb-hover": "rgb(34 32 29 / 55%)",
       "scrollbar-track": "transparent",
-      "attention": "#b82d44",
+      "attention": "#a6263c",
       "attention-dot": "#e04a5f",
-      "danger": "#b51f36",
-      "success": "#1f6b3d",
+      "danger": "#a81b31",
+      "success": "#1b6136",
       "merged": "#613e9c",
       "info": "#1e568a",
-      "warning": "#8a5311",
+      "warning": "#7e4b0e",
       "danger-tint": "#fbedf0",
       "danger-border": "#e8b0ba",
       "success-tint": "#e8f4ec",
@@ -988,14 +970,14 @@
         "src": "assets/backgrounds/paper-dots-dark.svg",
         "fit": "tile",
         "position": "center",
-        "opacity": 1,
+        "opacity": 0.1,
         "blur": 0
       },
       "composer": {
         "src": "assets/backgrounds/composer-note-dark.svg",
         "fit": "tile",
         "position": "center",
-        "opacity": 0.9,
+        "opacity": 0.055,
         "blur": 0
       }
     },
@@ -1078,7 +1060,7 @@
       "switch-off": "#3b3833",
       "switch-thumb": "#1b1a18",
       "track": "#35322d",
-      "send": "#70685c",
+      "send": "#8a8072",
       "scrollbar-thumb": "rgb(235 229 216 / 28%)",
       "scrollbar-thumb-hover": "rgb(235 229 216 / 52%)",
       "scrollbar-track": "transparent",
