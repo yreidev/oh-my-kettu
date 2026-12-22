@@ -1,14 +1,14 @@
 {
   "kettuTheme": 2,
-  "name": "线条小狗 · 极简线稿",
+  "name": "Line Puppy Sketch",
   "author": "yreidev",
   "version": "0.1.0",
   "license": "MIT",
-  "description": "极简粗线条手绘风，十层能力全开。",
+  "description": "Minimalist hand-drawn ink theme with all 10 layers.",
   "locales": {
-    "en": {
-      "name": "Line Puppy Sketch",
-      "description": "Minimalist hand-drawn ink theme with all 10 layers."
+    "zh-CN": {
+      "name": "线条小狗 · 极简线稿",
+      "description": "极简粗线条手绘风，十层能力全开。"
     }
   },
   "preview": "assets/preview.png",
