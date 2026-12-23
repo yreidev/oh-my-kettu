@@ -8,23 +8,25 @@
 oh-my-kettu/
 ├── README.md
 └── themes/
-    └── line-puppy-sketch/     # 线条小狗 · 极简线稿 (Format 2, v0.1.0)
+    └── line-puppy-sketch/     # 线条小狗 · 极简线稿 (Format 2, v0.2.0)
         ├── theme.json
         ├── theme.css
+        ├── README.md
+        ├── README.zh-CN.md
         └── assets/
 ```
 
-> 每个主题子目录下只保留 `theme.json`、`theme.css` 与 `assets/`，以符合 Kettu 第 2 版主题包的校验要求。
+> 每个主题子目录下只保留 `theme.json`、`theme.css`、可选 `README*.md` 与 `assets/`，以符合 Kettu 第 2 版主题包的校验要求。
 
 ## 当前主题
 
 | 主题目录 | 名称 | 版本 | 说明 |
 | --- | --- | --- | --- |
-| `themes/line-puppy-sketch` | 线条小狗 · 极简线稿 | `0.1.0` | 极简粗线条手绘风，补齐 Format 2 全部 10 层能力：浅/深双模式、8/8 声明式选项、2K 静图 + 1080p 循环视频、6 张无缝 SVG 纸纹背景、随包手写风标题字体、5 类原创提示音效、75 枚手绘 SVG 图标、TextMate 配色与自定义槽位 CSS。 |
+| `themes/line-puppy-sketch` | 线条小狗 · 极简线稿 | `0.2.0` | 极简粗线条手绘风，面向桌面端、Web、iOS、Android 与鸿蒙全端适配：浅/深双模式、8/8 声明式选项、透明底循环动态 WebP + 2K 静态插画（`contain` 全比例无裁切）、6 张无缝 PNG 纸纹平铺图、随包 `.ttf` 手写标题字体、5 类原创 `.wav` 提示音效、75 枚手绘 SVG 图标、TextMate 配色与自定义槽位 CSS。 |
 
 > **素材与字体许可提示**：
 > - `themes/line-puppy-sketch/assets/backgrounds/sketch-*` 与 `app-icon.png` / `preview.png` 包含线条小狗（Moonlab Studio）角色形象素材，版权归原作者所有。
-> - `assets/fonts/lxgw-marker-gothic.woff2` 为 **LXGW Marker Gothic（霞鹜漫黑）**，遵循 **SIL Open Font License 1.1**；`assets/sounds/*.wav` 与所有 `.svg` 纸纹/图标均为原创合成/绘制。
+> - `assets/fonts/lxgw-marker-gothic.ttf` 为 **LXGW Marker Gothic（霞鹜漫黑）**，遵循 **SIL Open Font License 1.1**；`assets/sounds/*.wav`、PNG 纸纹与所有 `.svg` 图标均为原创合成/绘制。
 
 ## 安装方式
 

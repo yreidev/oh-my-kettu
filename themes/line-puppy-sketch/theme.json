@@ -2,7 +2,7 @@
   "kettuTheme": 2,
   "name": "Line Puppy Sketch",
   "author": "yreidev",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "MIT",
   "description": "Cozy hand-drawn ink theme with looping puppy doodles.",
   "locales": {
@@ -20,7 +20,7 @@
     "faces": [
       {
         "family": "SketchMarker",
-        "src": "assets/fonts/lxgw-marker-gothic.woff2",
+        "src": "assets/fonts/lxgw-marker-gothic.ttf",
         "weight": "400",
         "style": "normal"
       }
@@ -441,27 +441,27 @@
         "zh-CN": "背景形式"
       },
       "description": {
-        "en": "Switch between 1080p seamless looping videos and 2K crisp static illustrations.",
-        "zh-CN": "在 1080p 静音循环动态视频与 2K 静态原图之间切换。"
+        "en": "Switch between looping animated WebP doodles (animated on desktop/web, crisp frame on mobile) and static 2K illustrations.",
+        "zh-CN": "在透明循环动图（桌面/网页播放动效，移动端清晰显示静帧）与 2K 静态插画之间切换。"
       },
       "default": "video",
       "choices": [
         {
           "value": "video",
           "label": {
-            "en": "Looping 1080p video",
-            "zh-CN": "1080p 循环动效"
+            "en": "Looping animation",
+            "zh-CN": "循环动态小狗"
           },
           "swatch": {
-            "light": "#fdfbf7",
-            "dark": "#1b1915"
+            "light": "#fffef9",
+            "dark": "#1b1a18"
           }
         },
         {
           "value": "static",
           "label": {
             "en": "Static 2K art",
-            "zh-CN": "2K 静态原图"
+            "zh-CN": "2K 静态插画"
           },
           "swatch": {
             "light": "#f7f5ee",
@@ -662,7 +662,7 @@
             "light": {
               "backgrounds": {
                 "thread": {
-                  "src": "assets/backgrounds/paper-dots-light.svg",
+                  "src": "assets/backgrounds/paper-dots-light.png",
                   "fit": "tile",
                   "position": "center",
                   "opacity": 0.1,
@@ -673,7 +673,7 @@
             "dark": {
               "backgrounds": {
                 "thread": {
-                  "src": "assets/backgrounds/paper-dots-dark.svg",
+                  "src": "assets/backgrounds/paper-dots-dark.png",
                   "fit": "tile",
                   "position": "center",
                   "opacity": 0.09,
@@ -697,7 +697,7 @@
             "light": {
               "backgrounds": {
                 "thread": {
-                  "src": "assets/backgrounds/paper-grid-light.svg",
+                  "src": "assets/backgrounds/paper-grid-light.png",
                   "fit": "tile",
                   "position": "center",
                   "opacity": 0.065,
@@ -708,7 +708,7 @@
             "dark": {
               "backgrounds": {
                 "thread": {
-                  "src": "assets/backgrounds/paper-grid-dark.svg",
+                  "src": "assets/backgrounds/paper-grid-dark.png",
                   "fit": "tile",
                   "position": "center",
                   "opacity": 0.065,
@@ -725,23 +725,23 @@
     "code": "assets/code/sketch-light.json",
     "backgrounds": {
       "window": {
-        "src": "assets/backgrounds/sketch-light.mp4",
-        "fit": "cover",
+        "src": "assets/backgrounds/sketch-light.webp",
+        "fit": "contain",
         "position": "bottom",
         "opacity": 1,
         "blur": 0,
-        "overlay": "#fdfbf7",
+        "overlay": "#fffef9",
         "overlayOpacity": 0
       },
       "sidebar": {
-        "src": "assets/backgrounds/paper-dots-light.svg",
+        "src": "assets/backgrounds/paper-dots-light.png",
         "fit": "tile",
         "position": "center",
         "opacity": 0.08,
         "blur": 0
       },
       "composer": {
-        "src": "assets/backgrounds/composer-note-light.svg",
+        "src": "assets/backgrounds/composer-note-light.png",
         "fit": "tile",
         "position": "center",
         "opacity": 0.055,
@@ -964,23 +964,23 @@
     "code": "assets/code/sketch-dark.json",
     "backgrounds": {
       "window": {
-        "src": "assets/backgrounds/sketch-dark.mp4",
-        "fit": "cover",
+        "src": "assets/backgrounds/sketch-dark.webp",
+        "fit": "contain",
         "position": "bottom",
         "opacity": 1,
         "blur": 0,
-        "overlay": "#1b1915",
+        "overlay": "#1b1a18",
         "overlayOpacity": 0
       },
       "sidebar": {
-        "src": "assets/backgrounds/paper-dots-dark.svg",
+        "src": "assets/backgrounds/paper-dots-dark.png",
         "fit": "tile",
         "position": "center",
         "opacity": 0.1,
         "blur": 0
       },
       "composer": {
-        "src": "assets/backgrounds/composer-note-dark.svg",
+        "src": "assets/backgrounds/composer-note-dark.png",
         "fit": "tile",
         "position": "center",
         "opacity": 0.055,

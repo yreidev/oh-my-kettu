@@ -1,6 +1,12 @@
 /* 线条小狗 · 极简线稿 (Line Puppy Sketch) — Kettu Format 2 Theme CSS */
 /* 致敬原版极简粗线条平涂手绘风：利落描边、无多余渐变模糊、扁平贴纸感硬阴影。 */
 
+/* 窗口根容器统一铺当前画纸底色（纯白便签纸 / 暖米手账纸 / 深色暖黑），
+   确保透明底小狗插画与各比例屏幕无缝贴合、无底色接缝。 */
+[data-kettu-region='app'] {
+  background-color: var(--bg-app);
+}
+
 [data-kettu-region='sidebar'] {
   border-right: var(--border-width) solid var(--border-subtle);
 }
