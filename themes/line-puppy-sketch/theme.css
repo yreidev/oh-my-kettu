@@ -7,6 +7,12 @@
   background-color: var(--bg-app);
 }
 
+/* 移动端（iOS/Android/鸿蒙）忽略 theme.css，使用 theme.json 里的 position: center
+   让两只小狗避开底部输入栏完整露出；桌面端与 Web 端覆盖为贴底，稳坐左右两角。 */
+[data-theme-bg-region='window'] > .kettu-theme-bg__media {
+  object-position: bottom !important;
+}
+
 [data-kettu-region='sidebar'] {
   border-right: var(--border-width) solid var(--border-subtle);
 }

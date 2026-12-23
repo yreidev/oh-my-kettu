@@ -2,7 +2,7 @@
   "kettuTheme": 2,
   "name": "Line Puppy Sketch",
   "author": "yreidev",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "license": "MIT",
   "description": "Cozy hand-drawn ink theme with looping puppy doodles.",
   "locales": {
@@ -727,7 +727,7 @@
       "window": {
         "src": "assets/backgrounds/sketch-light.webp",
         "fit": "contain",
-        "position": "bottom",
+        "position": "center",
         "opacity": 1,
         "blur": 0,
         "overlay": "#fffef9",
@@ -966,7 +966,7 @@
       "window": {
         "src": "assets/backgrounds/sketch-dark.webp",
         "fit": "contain",
-        "position": "bottom",
+        "position": "center",
         "opacity": 1,
         "blur": 0,
         "overlay": "#1b1a18",

@@ -5,7 +5,7 @@ A cozy, minimalist hand-drawn theme featuring thick ink outlines, flat sticker s
 ## Highlights
 
 - **Light & dark modes** — Crisp note paper by day (`#fffef9`) and warm charcoal chalkboard by night (`#1b1a18`), tuned for comfortable long sessions.
-- **Cross-platform ready** — Native support across Desktop, Web, iOS, Android, and HarmonyOS: alpha-transparent puppy art (`fit: contain`, `position: bottom`) stays uncropped from 21:9 ultrawide to portrait phones, bundled `.ttf` headings, PNG paper tiles, and universal `.wav` sounds.
+- **Cross-platform ready** — Native support across Desktop, Web, iOS, Android, and HarmonyOS: alpha-transparent puppy art (`fit: contain`) anchors to the bottom corners on desktop/web and centers above the composer bar on mobile, alongside bundled `.ttf` headings, PNG paper tiles, and universal `.wav` sounds.
 - **Full-window animated doodles** — Seamless looping transparent WebP doodles (animated on Desktop/Web, crisp frame on mobile, plus 2K static PNG option) visible across the entire session canvas and sidebar, whether the sidebar is open or collapsed.
 - **8 customizable options** in Theme Home:
   - **Accent color**: Classic ink, Heart red, Golden tan, Clover green
